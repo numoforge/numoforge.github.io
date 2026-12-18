@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Shipping Voxify Lite: a 7.4 MB music player · Numoforge</title>
+<meta name="description" content="How Voxify Lite became a 7.4 MB dark-premium Android music player — a trimmed fork of Blazify, with the core kept and the bloat truly removed.">
+<meta name="color-scheme" content="dark">
+<link rel="stylesheet" href="../style.css?v=2">
+</head>
+<body>
+<div class="wrap">
+  <header class="topbar">
+    <a class="brand" href="../"><span class="mark" aria-hidden="true">N</span> Numoforge</a>
+    <nav aria-label="Main">
+      <a href="../#projects">Projects</a>
+      <a href="../#values">Values</a>
+      <a href="./" class="active">Blog</a>
+      <a href="../#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <article class="article">
+      <a class="back" href="./">← All posts</a>
+      <h1>Shipping Voxify Lite: a 7.4 MB music player</h1>
+      <p class="meta">December 2026 · Numo</p>
+
+      <p>Voxify Lite is my Android music player, and it started from a simple
+        wish: a player that feels premium and alive, but stays small, light on
+        battery, and honest about what it does. Rather than starting from zero,
+        I forked <a href="https://github.com/rajendra7169/blazify">Blazify</a>,
+        an open-source YouTube Music client, and trimmed it down into my own
+        app. Voxify Lite is free and open source under the GPL-3.0 license,
+        with full attribution to Blazify and the projects it builds on.</p>
+
+      <h2>Half the size, measured honestly</h2>
+      <p>The result is a 7.4 MB APK. For a fair comparison, I built the upstream
+        app in release mode with the same configuration: it came to roughly
+        16 MB. So Voxify Lite is about half the size, release against release —
+        not a debug build dressed up to look good. Getting there meant removing
+        features for real, not just hiding them: no song recognition, no social
+        integrations, no auto-updater, no extra player designs, no unused
+        languages. If a feature was cut, its code left the app.</p>
+
+      <h2>What stayed</h2>
+      <p>Everything that matters for listening stayed: search and streaming,
+        offline downloads, playlists, local songs on your device, synchronized
+        lyrics, a built-in equalizer, background playback with lock-screen
+        controls, and a full queue — play next, reorder, shuffle, repeat. The
+        caches are sized for a Lite app too: 256 MB for songs and 128 MB for
+        images, so the app respects your storage instead of quietly filling it.</p>
+
+      <h2>My own look</h2>
+      <p>A fork should still have its own identity. Voxify Lite wears pure-black
+        and charcoal surfaces with purple and lavender accents, a floating dock,
+        and a big translucent V behind the greeting card on the home screen.
+        It is dark, premium, and minimal — designed to feel alive without
+        becoming heavy.</p>
+
+      <h2>Try it</h2>
+      <p>The latest release is v1.2.5. You can
+        <a href="https://github.com/numoforge/voxify-lite/releases/latest">download the APK</a>
+        or browse the source at
+        <a href="https://github.com/numoforge/voxify-lite">github.com/numoforge/voxify-lite</a>.
+        One honest note: Voxify Lite is an independent open-source project, not
+        an official Google or YouTube app. Feedback is welcome —
+        <a href="mailto:genduck@astermail.org">genduck@astermail.org</a>.</p>
+    </article>
+  </main>
+
+  <footer>
+    <div class="foot">
+      <span>© 2026 Numoforge · Built lightweight, like everything here.</span>
+      <span><a href="https://github.com/numoforge">GitHub</a> ·
+        <a href="./">Blog</a> ·
+        <a href="mailto:genduck@astermail.org">Email</a></span>
+    </div>
+  </footer>
+</div>
+</body>
+</html>
