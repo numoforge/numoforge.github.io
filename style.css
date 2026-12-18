@@ -13,12 +13,13 @@ body{margin:0;background:var(--bg);color:var(--text);
 a{color:inherit}
 :focus-visible{outline:3px solid var(--lavender);outline-offset:3px;border-radius:8px}
 
-/* ambient glows */
-body::before,body::after{content:"";position:fixed;border-radius:50%;filter:blur(110px);
-  pointer-events:none;z-index:0;opacity:.5}
-body::before{width:520px;height:520px;background:rgba(139,92,246,.32);top:-180px;left:-140px}
-body::after{width:460px;height:460px;background:rgba(255,122,89,.22);top:340px;right:-180px}
-header,main,footer{position:relative;z-index:1}
+/* ambient glows: painted into the background (no fixed blur layers,
+   which ghost/overlap text while scrolling on mobile GPUs) */
+body{background:
+  radial-gradient(520px 520px at -80px -120px, rgba(139,92,246,.20), transparent 65%),
+  radial-gradient(460px 460px at calc(100% + 120px) 420px, rgba(255,122,89,.13), transparent 65%),
+  var(--bg);
+  background-repeat:no-repeat}
 
 .wrap{max-width:1080px;margin:0 auto;padding:0 22px}
 
