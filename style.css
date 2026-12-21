@@ -50,8 +50,8 @@ nav a.nav-cta{color:#fff;background:var(--grad);font-weight:800}
 nav a.nav-cta:hover{color:#fff;filter:brightness(1.08)}
 
 /* hero — lively, but leaves the screen quickly */
-.hero{display:grid;grid-template-columns:1.08fr .92fr;gap:34px;align-items:center;
-  padding:46px 0 40px}
+.hero{padding:52px 0 44px}
+.hero-copy{max-width:760px}
 .eyebrow{display:inline-flex;align-items:center;gap:8px;color:var(--lavender);
   font-weight:700;font-size:.74rem;letter-spacing:.12em;text-transform:uppercase;
   border:1px solid var(--border);background:rgba(20,20,27,.8);
@@ -72,39 +72,6 @@ nav a.nav-cta:hover{color:#fff;filter:brightness(1.08)}
 .btn-primary:hover{filter:brightness(1.08)}
 .btn-ghost{background:rgba(20,20,27,.8);border-color:var(--border);color:var(--text)}
 .btn-ghost:hover{border-color:var(--lavender)}
-.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:28px 0 0;
-  padding-top:18px;border-top:1px solid var(--border)}
-.stats>div{min-width:0}
-.stats dt{font-size:1.18rem;font-weight:880;letter-spacing:-.3px;white-space:nowrap;line-height:1.2}
-.stats dd{margin:3px 0 0;color:var(--muted);font-size:.76rem;font-weight:650;line-height:1.35}
-
-/* hero brand panel — logos and colour only, no app screenshots */
-.hero-brand{position:relative;overflow:hidden;border:1px solid var(--border);
-  border-radius:22px;padding:18px;display:grid;gap:12px;
-  background:
-    radial-gradient(300px 220px at 0% 0%, rgba(139,92,246,.26), transparent 68%),
-    radial-gradient(300px 220px at 100% 100%, rgba(255,122,89,.20), transparent 68%),
-    linear-gradient(165deg,#191924,#101017)}
-.hero-brand::before{content:"";position:absolute;inset:0;pointer-events:none;
-  background-image:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),
-    linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);
-  background-size:34px 34px}
-.brand-app{position:relative;display:flex;align-items:center;gap:14px;
-  padding:15px 16px;border-radius:18px;border:1px solid var(--border);
-  background:rgba(12,12,18,.72)}
-.brand-voxify{border-color:rgba(139,92,246,.42)}
-.brand-bacon{border-color:rgba(255,122,89,.38)}
-.brand-app img{width:58px;height:58px;object-fit:contain;flex:none;border-radius:16px}
-.brand-voxify img{mix-blend-mode:screen}
-.brand-app>div{min-width:0}
-.brand-app strong{display:block;font-size:1.06rem;font-weight:850;letter-spacing:-.2px;line-height:1.25}
-.brand-app span{color:var(--muted);font-size:.86rem;font-weight:620;line-height:1.4}
-.brand-ver{margin-left:auto;flex:none;color:var(--lavender)!important;
-  border:1px solid var(--border);border-radius:999px;padding:4px 10px;
-  font-size:.74rem!important;font-weight:800!important;background:rgba(255,255,255,.04)}
-.brand-bacon .brand-ver{color:var(--amber)!important}
-.brand-note{position:relative;margin:1px 4px 0;color:var(--muted);
-  font-size:.88rem;font-weight:650;text-align:center}
 
 /* marquee */
 .marquee{border-top:1px solid var(--border);border-bottom:1px solid var(--border);
@@ -227,7 +194,7 @@ footer{padding:40px 0 30px;color:var(--muted);font-size:.88rem}
 .card p{color:var(--muted)}
 
 @media(max-width:900px){
-  .hero{grid-template-columns:1fr;padding:34px 0 32px;gap:26px}
+  .hero{padding:38px 0 34px}
   .posts{grid-template-columns:1fr}
   .values{grid-template-columns:repeat(2,1fr)}
 }
@@ -236,16 +203,7 @@ footer{padding:40px 0 30px;color:var(--muted);font-size:.88rem}
   .wrap>.topbar{margin:0 -16px;padding-left:16px;padding-right:16px}
   nav a{padding:6px 10px;font-size:.88rem}
   nav a.nav-values{display:none}
-  .hero{gap:20px;padding:28px 0}
-  .stats{gap:8px}
-  .stats dt{font-size:1.02rem}
-  .stats dd{font-size:.7rem}
-  .hero-brand{padding:13px;border-radius:20px;gap:10px}
-  .brand-app{padding:12px 13px;gap:12px;border-radius:16px}
-  .brand-app img{width:48px;height:48px;border-radius:13px}
-  .brand-app strong{font-size:1rem}
-  .brand-app span{font-size:.8rem}
-  .brand-note{font-size:.82rem}
+  .hero{padding:30px 0 28px}
   section{padding-top:38px}
   .section-head{margin-bottom:16px}
   .section-sub{flex-basis:100%}
@@ -278,12 +236,6 @@ footer{padding:40px 0 30px;color:var(--muted);font-size:.88rem}
 }
 @media(max-width:360px){
   .eyebrow{font-size:.67rem;letter-spacing:.09em;padding:6px 11px;line-height:1.45}
-  .stats dd{font-size:.66rem}
-  .brand-app{padding:11px 12px}
-  .brand-app img{width:44px;height:44px}
-  .brand-ver{display:none}
-  .hero-brand{padding:11px}
-  .stats dt{font-size:.94rem}
   .feature-copy{padding:17px 16px 0}
   .feature-foot{padding:13px 16px 16px}
   .btn-sm{font-size:.8rem}
