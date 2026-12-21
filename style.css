@@ -71,27 +71,32 @@ nav a.nav-cta:hover{color:#fff;filter:brightness(1.08)}
 .stats dt{font-size:1.18rem;font-weight:880;letter-spacing:-.3px;white-space:nowrap}
 .stats dd{margin:1px 0 0;color:var(--muted);font-size:.76rem;font-weight:650;line-height:1.35}
 
-/* hero stage: small real app screens in a slim panel */
-.hero-stage{position:relative;border:1px solid var(--border);border-radius:24px;
+/* hero brand panel — logos and colour only, no app screenshots */
+.hero-brand{position:relative;overflow:hidden;border:1px solid var(--border);
+  border-radius:22px;padding:18px;display:grid;gap:12px;
   background:
-    radial-gradient(320px 260px at 18% 0%, rgba(139,92,246,.28), transparent 65%),
-    radial-gradient(320px 260px at 100% 100%, rgba(255,122,89,.24), transparent 65%),
-    linear-gradient(165deg,#191924,#101017);
-  height:372px;overflow:hidden}
-.hero-stage::before{content:"";position:absolute;inset:0;
-  background-image:linear-gradient(rgba(255,255,255,.04) 1px,transparent 1px),
-    linear-gradient(90deg,rgba(255,255,255,.04) 1px,transparent 1px);
-  background-size:36px 36px}
-.phone{border-radius:22px;overflow:hidden;border:1px solid #34344A;background:#0B0B10;
-  box-shadow:0 18px 44px rgba(0,0,0,.55)}
-.phone img{display:block;width:100%;height:100%;object-fit:cover;object-position:top}
-.hero-stage .phone{position:absolute;width:158px;height:322px}
-.phone-front{left:11%;top:30px;transform:rotate(-3deg)}
-.phone-back{right:9%;top:52px;transform:rotate(3.5deg)}
-.stage-chip{position:absolute;font-weight:800;font-size:.76rem;padding:6px 12px;
-  border-radius:999px;border:1px solid var(--border);background:rgba(12,12,18,.94)}
-.chip-v{left:16px;bottom:16px;color:var(--lavender)}
-.chip-b{right:16px;top:16px;color:var(--amber)}
+    radial-gradient(300px 220px at 0% 0%, rgba(139,92,246,.26), transparent 68%),
+    radial-gradient(300px 220px at 100% 100%, rgba(255,122,89,.20), transparent 68%),
+    linear-gradient(165deg,#191924,#101017)}
+.hero-brand::before{content:"";position:absolute;inset:0;pointer-events:none;
+  background-image:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),
+    linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);
+  background-size:34px 34px}
+.brand-app{position:relative;display:flex;align-items:center;gap:14px;
+  padding:15px 16px;border-radius:18px;border:1px solid var(--border);
+  background:rgba(12,12,18,.72)}
+.brand-voxify{border-color:rgba(139,92,246,.42)}
+.brand-bacon{border-color:rgba(255,122,89,.38)}
+.brand-app img{width:58px;height:58px;object-fit:contain;flex:none;border-radius:16px}
+.brand-voxify img{mix-blend-mode:screen}
+.brand-app strong{display:block;font-size:1.06rem;font-weight:850;letter-spacing:-.2px}
+.brand-app span{color:var(--muted);font-size:.86rem;font-weight:620}
+.brand-ver{margin-left:auto;flex:none;color:var(--lavender)!important;
+  border:1px solid var(--border);border-radius:999px;padding:4px 10px;
+  font-size:.74rem!important;font-weight:800!important;background:rgba(255,255,255,.04)}
+.brand-bacon .brand-ver{color:var(--amber)!important}
+.brand-note{position:relative;margin:1px 4px 0;color:var(--muted);
+  font-size:.88rem;font-weight:650;text-align:center}
 
 /* marquee */
 .marquee{border-top:1px solid var(--border);border-bottom:1px solid var(--border);
@@ -117,19 +122,19 @@ h2{font-size:clamp(1.5rem,3.8vw,2.1rem);margin:0;font-weight:860;letter-spacing:
   font-size:.9rem;border:1px solid var(--border);padding:8px 16px;border-radius:999px;transition:.2s}
 .more-link:hover{border-color:var(--lavender);color:var(--text)}
 
-/* project cards — compact, screenshot as a small side visual */
-.feature{margin-top:20px;
+/* project cards — compact, logo + colour only, no screenshots */
+.feature{position:relative;margin-top:18px;
   border:1px solid var(--border);border-radius:24px;overflow:hidden;
   background:linear-gradient(165deg,var(--surface-2),var(--surface));
   box-shadow:var(--shadow)}
-.feature-main{display:grid;grid-template-columns:1fr 252px}
-.feature.flip .feature-copy{order:2}
-.feature.flip .feature-visual{order:1}
-.feature-copy{padding:26px 28px 6px}
-.feature-foot{padding:14px 28px 26px}
+.feature::before{content:"";position:absolute;top:0;left:0;right:0;height:3px}
+.feature.voxify::before{background:linear-gradient(90deg,var(--violet),var(--lavender),transparent)}
+.feature.bacon::before{background:linear-gradient(90deg,var(--coral),var(--amber),transparent)}
+.feature-copy{padding:24px 26px 4px}
+.feature-foot{padding:13px 26px 24px}
 .feature-top{display:flex;gap:14px;align-items:center;margin-bottom:13px}
-.feature .logo{width:50px;height:50px;border-radius:15px;object-fit:contain;
-  background:#0E0E13;border:1px solid var(--border);padding:4px;flex:none}
+.feature .logo{width:52px;height:52px;border-radius:15px;object-fit:contain;flex:none}
+.feature.voxify .logo{mix-blend-mode:screen}
 .feature h3{font-size:1.45rem;margin:0;font-weight:860;letter-spacing:-.4px;line-height:1.15}
 .feature .tag{font-weight:780;font-size:.72rem;letter-spacing:.06em;text-transform:uppercase}
 .feature.voxify .tag{color:var(--lavender)} .feature.bacon .tag{color:var(--amber)}
@@ -144,16 +149,6 @@ h2{font-size:clamp(1.5rem,3.8vw,2.1rem);margin:0;font-weight:860;letter-spacing:
 .btn-coral{background:linear-gradient(100deg,var(--coral),var(--amber));color:#241109;
   box-shadow:0 9px 22px rgba(255,122,89,.3)}
 .btn-violet:hover,.btn-coral:hover{filter:brightness(1.07)}
-.feature-visual{position:relative;display:grid;place-items:end center;
-  padding:26px 22px 0;overflow:hidden;min-height:250px}
-.feature.voxify .feature-visual{background:
-  radial-gradient(280px 230px at 50% 0%, rgba(139,92,246,.36), transparent 68%),
-  linear-gradient(180deg,#1B1530,#12101E)}
-.feature.bacon .feature-visual{background:
-  radial-gradient(280px 230px at 50% 0%, rgba(255,122,89,.34), transparent 68%),
-  linear-gradient(180deg,#2A1A14,#171008)}
-.feature-visual .phone{width:138px;height:252px;border-radius:20px 20px 0 0;border-bottom:0}
-
 /* values — small tiles, two across on phones */
 .values{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:20px}
 .value{position:relative;background:rgba(20,20,27,.85);border:1px solid var(--border);
@@ -214,10 +209,6 @@ footer{padding:36px 0 28px;color:var(--muted);font-size:.88rem}
 
 @media(max-width:900px){
   .hero{grid-template-columns:1fr;padding:34px 0 32px;gap:26px}
-  .hero-stage{height:300px}
-  .hero-stage .phone{width:132px;height:268px}
-  .phone-front{left:13%}
-  .phone-back{right:11%}
   .posts{grid-template-columns:1fr}
   .values{grid-template-columns:repeat(2,1fr)}
 }
@@ -229,18 +220,18 @@ footer{padding:36px 0 28px;color:var(--muted);font-size:.88rem}
   .stats{gap:8px}
   .stats dt{font-size:1.02rem}
   .stats dd{font-size:.7rem}
-  .hero-stage{height:230px;border-radius:20px}
-  .hero-stage .phone{width:104px;height:212px}
-  .phone-front{left:10%;top:16px}
-  .phone-back{right:8%;top:30px}
+  .hero{gap:20px;padding-bottom:28px}
+  .hero-brand{padding:13px;border-radius:20px;gap:10px}
+  .brand-app{padding:12px 13px;gap:12px;border-radius:16px}
+  .brand-app img{width:48px;height:48px;border-radius:13px}
+  .brand-app strong{font-size:1rem}
+  .brand-app span{font-size:.8rem}
+  .brand-note{font-size:.82rem}
   section{padding-top:38px}
-  /* project card: text left, small screenshot right — never a giant panel */
-  .feature{border-radius:20px;margin-top:16px}
-  .feature-main{grid-template-columns:1fr 112px}
-  .feature.flip .feature-copy{order:1}
-  .feature.flip .feature-visual{order:2}
-  .feature-copy{padding:18px 12px 4px 18px}
-  .feature-foot{padding:12px 18px 18px}
+  /* project card: one compact column — never a giant panel */
+  .feature{border-radius:20px;margin-top:14px}
+  .feature-copy{padding:19px 18px 2px}
+  .feature-foot{padding:11px 18px 18px}
   .feature-top{gap:11px;margin-bottom:10px}
   .feature .logo{width:42px;height:42px;border-radius:12px}
   .feature h3{font-size:1.22rem}
@@ -250,8 +241,6 @@ footer{padding:36px 0 28px;color:var(--muted);font-size:.88rem}
   .chips li{font-size:.72rem;padding:4px 9px}
   .btn-sm{padding:9px 13px;font-size:.83rem}
   .actions .btn{flex:1 1 auto}
-  .feature-visual{padding:16px 12px 0;min-height:0}
-  .feature-visual .phone{width:88px;height:188px;border-radius:16px 16px 0 0}
   .value{padding:15px 14px;border-radius:16px}
   .post{padding:16px;border-radius:16px}
   .contact{padding:28px 20px;border-radius:20px}
@@ -260,12 +249,29 @@ footer{padding:36px 0 28px;color:var(--muted);font-size:.88rem}
   .value{padding:13px 12px}
   .value p{font-size:.82rem}
   .post{padding:15px}
-  .feature-main{grid-template-columns:1fr 100px}
-  .feature-visual .phone{width:84px;height:176px}
-  .hero-stage .phone{width:106px;height:216px}
+  .brand-ver{display:none}
   .stats dt{font-size:.94rem}
 }
 @media(prefers-reduced-motion:reduce){
   *{transition:none!important;scroll-behavior:auto!important;animation:none!important}
   .js .reveal{opacity:1}
+}
+
+/* final compact pass: keep boxes proportionate on narrow phones */
+@media(max-width:640px){
+  .feature p{font-size:.88rem;line-height:1.5}
+  .chips{gap:5px}
+}
+@media(max-width:380px){
+  .actions{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+  .actions .btn{width:100%;padding-left:8px;padding-right:8px;text-align:center}
+  .feature.bacon .actions .btn:first-child{grid-column:1/-1}
+}
+@media(max-width:360px){
+  .brand-app{padding:11px 12px}
+  .brand-app img{width:44px;height:44px}
+  .hero-brand{padding:11px}
+  .feature-copy{padding:17px 16px 2px}
+  .feature-foot{padding:10px 16px 16px}
+  .btn-sm{font-size:.8rem}
 }
