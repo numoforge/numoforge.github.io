@@ -62,14 +62,11 @@ nav a.nav-cta:hover{color:#fff;filter:brightness(1.08)}
 .hero h1{font-size:clamp(1.95rem,5.6vw,3.6rem);line-height:1.06;margin:18px 0 12px;
   font-weight:880;letter-spacing:-.8px}
 .hero p.lead{color:var(--muted);font-size:clamp(.98rem,2vw,1.12rem);
-  max-width:50ch;margin:0 0 22px}
-.cta{display:flex;gap:10px;flex-wrap:wrap}
+  max-width:50ch;margin:0}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;
   min-height:44px;text-decoration:none;font-weight:800;text-align:center;
   font-size:.95rem;padding:11px 22px;border-radius:999px;border:1px solid transparent;
   transition:filter .2s,border-color .2s,background .2s}
-.btn-primary{background:var(--grad);color:#fff;box-shadow:0 10px 24px rgba(198,93,158,.35)}
-.btn-primary:hover{filter:brightness(1.08)}
 .btn-ghost{background:rgba(20,20,27,.8);border-color:var(--border);color:var(--text)}
 .btn-ghost:hover{border-color:var(--lavender)}
 
